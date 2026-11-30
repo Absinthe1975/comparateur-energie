@@ -517,3 +517,7 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 ## OHM Énergie gaz (28 nov. 2026)
 - Quatre PDF de grilles gaz particuliers : https://www.ohm-energie.com/ . Extra Eco Gaz (à compter du 29/10/2026) : B1 zone 1 0,1471 €/kWh, B0 0,1836 ; Classique Gaz 10 % biogaz (à partir du 2 nov. 2026) : 0,1540 et 0,1908 ; ces deux prix remplacent ceux du 27/08 et correspondent au comparateur du médiateur. Fixe 2 ans Gaz (0,1554) et Premi'Ohm 3 ans Gaz (0,1617), grilles du 1er sept. 2026 : déjà au site, inchangés. Page de l'offre (.mhtml) : sans nouveau prix.
 
+## Dyneff (30 nov. 2026)
+- Gaz Contrat+ 100 % vert, grille de novembre 2026 : https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/11/Contrat-gaz-100-vert-Prix-fixe-nov-26.pdf . B1 0,18913 €/kWh TTC (octobre : 0,1687), B0 0,23087 ; ajouté au site. Les grilles 55 % et 15 % de novembre n'ont pas pu être trouvées (la page Dyneff liste encore celles d'octobre).
+- Électricité Contrat+ Base et heures pleines / creuses, grilles « JAN27 » (nom de fichier 270101, donc à partir du 1er janv. 2027) : https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_JAN27_BASE_270101.pdf et https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_JAN27_HPHC_270101.pdf . Base 0,21132 €/kWh TTC (site : 0,1907, grille du 1er août 2026) ; heures pleines 0,22310 et creuses 0,16300 (site : 0,19649 et 0,16034) ; abonnements mensuels TTC : 6 à 8 kVA 15,86 €, 9 à 11 kVA 19,88 €, 12 à 14 kVA 23,76 € (Base). À appliquer le 1er janv. 2027, pas avant.
+
