@@ -63,6 +63,7 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 - page de prix (second comparateur) : https://www.fournisseurs-electricite.com/fournisseurs/alpiq/tarifs
 - page de parrainage : https://prix-elec.com/fournisseurs/alpiq/parrainage
 - source : Grille officielle Alpiq Sérénité, particuliers (valable à compter du 1er août 2026) (Sérénité) : https://particuliers.alpiq.fr/grille-tarifaire/particuliers/PRIX_SERENITE.pdf
+- source : Comparateur du médiateur national de l'énergie (6 et 9 kVA, 6 000 kWh, Onnaing, 24-25 nov. 2026) : prix du kWh TTC lus tels quels, pas de grille officielle du fournisseur reçue (Sérénité 100 % verte) : https://comparateur-offres.energie-info.fr/
 
 ### Alterna
 - site du fournisseur : https://www.alterna-energie.fr/
@@ -84,7 +85,7 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 - source : Grille officielle Dyneff (1er août 2026) (Contrat+ Électricité) : https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_BASE_260801.pdf
 - source : Grille officielle Dyneff gaz (PDF « Prix fixe oct-26 », émise le 1er octobre 2026) (Contrat+ Gaz 15 % Vert) : https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/09/Contrat-gaz-15-vert-Prix-fixe-oct-26.pdf
 - source : Grille officielle Dyneff gaz (PDF « Prix fixe oct-26 », émise le 1er octobre 2026) (Contrat+ Gaz 55 % Vert) : https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/09/Contrat-gaz-55-vert-Prix-fixe-oct-26.pdf
-- source : Grille officielle Dyneff gaz (PDF « Prix fixe oct-26 », émise le 1er octobre 2026) (Contrat+ Gaz 100 % Vert) : https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/09/Contrat-gaz-100-vert-Prix-fixe-oct-26.pdf
+- source : Grille officielle Dyneff gaz 100 % renouvelable (PDF « Prix fixe nov-26 », émise le 1er novembre 2026, reçue le 30 nov. 2026) : B1 0,18913 €/kWh TTC et 39,11 € par mois ; B0 0,23087 €/kWh et 13,62 € par mois ; prix du comparateur du médiateur (0,1891 €/kWh) retrouvé (Contrat+ Gaz 100 % Vert) : https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/11/Contrat-gaz-100-vert-Prix-fixe-nov-26.pdf
 
 ### EDF
 - site du fournisseur : https://particulier.edf.fr/
@@ -103,6 +104,7 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 - page de prix (comparateur) : https://prix-elec.com/fournisseurs/edf/offres
 - page de prix (second comparateur) : https://www.fournisseurs-electricite.com/fournisseurs/edf/tarifs
 - source : Grille officielle EDF Zen Fixe (PDF « Grille de prix », applicable au 1er octobre 2026) (Zen Fixe (prix fixe 2 ans)) : https://particulier.edf.fr/fr/accueil/electricite-gaz/zen-fixe.html
+- source : Comparateur du médiateur national de l'énergie (6 et 9 kVA, 6 000 kWh, Onnaing, 24-25 nov. 2026) : prix du kWh TTC lus tels quels, pas de grille officielle du fournisseur reçue (Elec Adapt 1 an) : https://comparateur-offres.energie-info.fr/
 - parrainage : Page officielle EDF + modalités du programme (PDF) : https://particulier.edf.fr/fr/accueil/electricite-gaz/choisir-edf/parrainage.html
 
 ### Ekwateur
@@ -193,6 +195,7 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 - page de parrainage : https://prix-elec.com/fournisseurs/octopus-energy/parrainage
 - source : Grille officielle Octopus Energy « Eco fixe Base » (applicable au 12 août 2026) (Eco fixe Base (moyenne hiver/été)) : https://a.storyblok.com/f/151412/x/f9e6edf063/grille-tarifaire-eco-fixe-aout-26-base.pdf
 - source : Grille officielle Octopus Energy « Intelligent Octopus Fixe » (applicable au 1er août 2026) (Intelligent Octopus) : https://a.storyblok.com/f/151412/x/fd25b7bad3/grille-tarifaire-intelligent_octopus_fixe_fevrier_aout26.pdf
+- source : Comparateur du médiateur national de l'énergie (6 et 9 kVA, 6 000 kWh, Onnaing, 24-25 nov. 2026) : prix du kWh TTC lus tels quels, pas de grille officielle du fournisseur reçue (Eco-fixe novembre 2026) : https://comparateur-offres.energie-info.fr/
 - source : Grille officielle Octopus Energy « Gaz Fixe -1 % Novembre 2026 » (applicable au 30 oct. 2026) (Gaz Fixe) : https://a.storyblok.com/f/151412/x/2f8da5bd67/grille-tarifaire-gaz_fixe_1_nov26_b.pdf
 
 ### OHM Énergie
@@ -208,6 +211,7 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 - page de prix (comparateur) : https://prix-elec.com/fournisseurs/plenitude/offres
 - page de prix (second comparateur) : https://www.fournisseurs-electricite.com/fournisseurs/plenitude/tarifs
 - page de parrainage : https://prix-elec.com/fournisseurs/plenitude/parrainage
+- source : Comparateur du médiateur national de l'énergie (6 et 9 kVA, 6 000 kWh, Onnaing, 24-25 nov. 2026) : prix du kWh TTC lus tels quels, pas de grille officielle du fournisseur reçue (Plenifix 1 an) : https://comparateur-offres.energie-info.fr/
 
 ### Primeo Energie
 - site du fournisseur : https://particuliers.primeo-energie.fr/
