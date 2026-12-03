@@ -14,7 +14,7 @@
  "https://prix-elec.com/fournisseurs/enercoop/offres|Offre Base": "0523077ca17e2909",
  "https://prix-elec.com/fournisseurs/ekwateur/offres|Gaz Naturel 15 % Biogaz Fixe": "635708e93fe3d343",
  "https://prix-elec.com/fournisseurs/edf/offres|Avantage Gaz 2 ans": "590881d001ce551a",
- "https://prix-elec.com/fournisseurs/gaz-de-bordeaux/offres|NovaFixe BioGaz": "35350633e3072a53",
+ "https://prix-elec.com/fournisseurs/gaz-de-bordeaux/offres|NovaFixe BioGaz": "6c3a8cf4ac49f1a3",
  "https://prix-elec.com/fournisseurs/ohm-energie/offres|Extra Eco Gaz": "bd87e685b47c0299",
  "https://prix-elec.com/fournisseurs/dyneff/offres|Contrat+ Gaz 15 % Vert": "38182e38e8f48a95",
  "https://prix-elec.com/fournisseurs/mint-energie/offres|Biogaz Online": "5917591679786b54",
@@ -28,8 +28,8 @@
  "https://prix-elec.com/fournisseurs/mint-energie/parrainage|Mint Énergie": "f20e41522d478fd6",
  "https://prix-elec.com/fournisseurs/alpiq/parrainage|Alpiq": "eb264639e3b0116c",
  "https://particuliers.primeo-energie.fr/wp-content/uploads/Reglement-du-programme-de-parrainage-Primeo-Energie-2026.pdf|Primeo Energie": "477a73ecc62c70e9",
- "https://www.hellowatt.fr/contrat-electricite/prix-electricite|tarif réglementé": "a1553e9d164a601d",
- "https://www.hellowatt.fr/contrat-gaz-naturel/prix-repere|prix repère": "7f74390554a235d6",
+ "https://www.hellowatt.fr/contrat-electricite/prix-electricite|tarif réglementé": "c4f3e86db0cab1a0",
+ "https://www.hellowatt.fr/contrat-gaz-naturel/prix-repere|prix repère": "f19211b417179edd",
  "https://jeswitch.fr/energie/actualites/prix-repere-gaz-naturel-cre|prix repère": "995f7e4be237e45b",
  "https://www.energie-info.fr/octobre-2026-publication-du-prix-repere-du-gaz-par-la-cre/|prix repère": "a23855f678729859",
  "grilles": {
@@ -111,6 +111,6 @@
   }
  },
  "https://www.gazdebordeaux.fr/nos-conseils-energie/mon-contrat-d-energie/parrainage-gaz-de-bordeaux|Gaz de Bordeaux": "6d34af3478fabc75",
- "https://prix-elec.com/fournisseurs/engie/offres|Gaz Référence 3 ans": "beb68241a16b2cf1",
+ "https://prix-elec.com/fournisseurs/engie/offres|Gaz Référence 3 ans": "4363b17a9793ff7b",
  "https://prix-elec.com/fournisseurs/ilek/offres|ÉnRFixe+ Gaz": "e13a0c426a780e27"
 }
