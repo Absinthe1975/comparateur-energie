@@ -1033,17 +1033,19 @@
       "k": "gdb",
       "name": "Gaz de Bordeaux",
       "offer": "NovaFixe BioGaz",
-      "a": 0.151,
-      "b0": 0.1928,
-      "niv": "confirmer",
-      "nivd": "01/11/2026",
-      "d": "6 nov. 2026",
+      "a": 0.1398,
+      "b0": 0.1816,
+      "niv": "officiel",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
       "typ": "fixe",
       "vert": true,
       "s": [
-        "Fiche descriptive officielle Gaz de Bordeaux, NovaFixe Gaz (grille annexe de novembre 2026, valeur de Paris 1er : le prix varie selon la commune, voir docs/GDB-GAZ-NOV2026.md)",
+        "Fiche descriptive Gaz de Bordeaux NovaFixe Gaz (prix fixe 3 ans, 20 % de biogaz), « prix de marché valorisé décembre 2026 », relevée pour Onnaing (B1 0,1398 €/kWh TTC, B0 0,1816, abonnements 30,06 et 12,70 € par mois) et Paris (B1 0,1409, B0 0,1827) : le site affiche le prix d'Onnaing.",
         "https://www.gazdebordeaux.fr/nos-offres-d-energie/gaz-naturel#telechargement-grille-tarifaire-gaz"
-      ]
+      ],
+      "ab1": 360.72,
+      "ab0": 152.4
     },
     {
       "k": "gdb",
