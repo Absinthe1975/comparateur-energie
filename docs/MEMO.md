@@ -12,7 +12,7 @@ Mémo mis à jour le 4 décembre 2026. Mise à jour automatique des prix : le pa
 Par ordre d'utilité. Un fichier enregistré (PDF ou .mhtml, Ctrl+S) suffit à chaque fois.
 
 **À envoyer en priorité** (clique sur le lien, enregistre la grille en PDF ou la page en .mhtml avec Ctrl+S, envoie-la-moi)
-- [EDF](https://particulier.edf.fr/fr/accueil/electricite-gaz/zen-fixe.html) : grille gaz Gaz Adapt 1 an (absent du site ; Avantage Gaz Optimisé et 2 ans reçues le 4 déc.). Si EDF n'a pas de page gaz lisible, ouvre l'[offre gaz EDF](https://particulier.edf.fr/) et cherche « Avantage Gaz ».
+- [EDF](https://particulier.edf.fr/fr/accueil/electricite-gaz/zen-fixe.html) : grille gaz **Gaz Adapt 1 an** (absent du site). Cherche-la sur l'[offre gaz EDF](https://particulier.edf.fr/).
 - [Gaz de Bordeaux](https://www.gazdebordeaux.fr/nos-offres-d-energie/gaz-naturel#telechargement-grille-tarifaire-gaz) : grille gaz (NovaFixe BioGaz, NovaFlex Gaz) ; [grille électricité](https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite#telechargement-grille-tarifaire-elec) à chaque début de mois.
 - [Dyneff](https://www.dyneff-elec-gaz.fr/offres/contrat-gaz-vert/) : grilles gaz 55 % et 15 % vert de novembre ou décembre (celles d'octobre sont déjà au site ; essaie de remplacer « 100-vert » par « 55-vert » ou « 15-vert » dans [le PDF de novembre](https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/11/Contrat-gaz-100-vert-Prix-fixe-nov-26.pdf)).
 - [Comparateur du médiateur](https://comparateur-offres.energie-info.fr/) : seulement si tu veux recouper autre chose (pas de script possible, robots.txt : « Disallow: / »). Restent à placer : Mon Contrat Elec Vert Fixe (0,2899, fournisseur inconnu), GEG et TotalEnergies Fixe 3 ans (prix du médiateur plus élevés).
