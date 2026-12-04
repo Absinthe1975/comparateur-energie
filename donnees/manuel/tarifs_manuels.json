@@ -745,8 +745,8 @@
       ]
     },
     {
-      "k": "edf",
-      "name": "EDF",
+      "k": "engie",
+      "name": "ENGIE",
       "offer": "Elec Adapt 1 an",
       "a": 0.21,
       "b": 0.2084,
