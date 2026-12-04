@@ -190,8 +190,8 @@
       "k": "gdb",
       "name": "Gaz de Bordeaux",
       "offer": "NovaFixe Élec",
-      "a": 0.1919,
-      "b": 0.19042,
+      "a": 0.19517,
+      "b": 0.19366,
       "ab6": 190.44,
       "ab9": 238.56,
       "abo": {
@@ -203,11 +203,11 @@
       },
       "abo_seul": true,
       "niv": "officiel",
-      "nivd": "01/11/2026",
-      "d": "5 nov. 2026",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
       "typ": "fixe",
       "s": [
-        "Fiche descriptive officielle Gaz de Bordeaux, NovaFixe Élec (grille annexe, souscriptions de novembre 2026, identique à Onnaing, Lille, Paris 1er, Marseille 01 et Moissac)",
+        "Fiches descriptives Gaz de Bordeaux du 1er décembre 2026 (souscription du 01/12 au 31/12/2026), relevées pour Onnaing (59264) et Paris (75001) : prix identiques dans les deux communes pour l'électricité. NovaFixe Élec : prix fixe 3 ans.",
         "https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite#telechargement-grille-tarifaire-elec"
       ]
     },
@@ -439,8 +439,8 @@
       "k": "gdb",
       "name": "Gaz de Bordeaux",
       "offer": "Novaflex Élec",
-      "a": 0.1968,
-      "b": 0.19526,
+      "a": 0.19843,
+      "b": 0.19688,
       "ab6": 190.44,
       "ab9": 238.56,
       "abo": {
@@ -452,13 +452,13 @@
       },
       "abo_seul": true,
       "niv": "officiel",
-      "nivd": "01/11/2026",
-      "d": "5 nov. 2026",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
       "typ": "indexe",
       "vert": true,
       "s": [
-        "Fiche descriptive officielle Gaz de Bordeaux, Novaflex Élec (grille annexe, identique à Onnaing, Lille, Paris 1er, Marseille 01 et Moissac pour la Base ; Onnaing seul relevé pour Novaflex)",
-        "https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite/offre-electricite-verte-prix-indexe"
+        "Fiches descriptives Gaz de Bordeaux du 1er décembre 2026 (souscription du 01/12 au 31/12/2026), relevées pour Onnaing (59264) et Paris (75001) : prix identiques dans les deux communes pour l'électricité. Novaflex Élec : indexé sur le tarif réglementé, moins 2 % sur le kWh HT.",
+        "https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite#telechargement-grille-tarifaire-elec"
       ]
     },
     {
@@ -748,15 +748,29 @@
       "k": "engie",
       "name": "ENGIE",
       "offer": "Elec Adapt 1 an",
-      "a": 0.21,
-      "b": 0.2084,
-      "d": "25 nov. 2026",
-      "niv": "confirmer",
+      "a": 0.21002,
+      "b": 0.20837,
+      "d": "4 déc. 2026",
+      "niv": "officiel",
       "typ": "indexe",
       "s": [
-        "Comparateur du médiateur national de l'énergie (6 et 9 kVA, 6 000 kWh, Onnaing, 24-25 nov. 2026) : prix du kWh TTC lus tels quels, pas de grille officielle du fournisseur reçue",
-        "https://comparateur-offres.energie-info.fr/"
-      ]
+        "Grille officielle ENGIE « Adapt 1 an », grille tarifaire de décembre 2026 (fiche descriptive Duo Adapt 1 an, reçue le 4 déc. 2026). Indexé sur le tarif réglementé.",
+        "https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche_descriptive_duo_adapt_1_an.pdf"
+      ],
+      "ab6": 191.42,
+      "ab9": 240.21,
+      "abo": {
+        "3": 146.09,
+        "6": 191.42,
+        "9": 240.21,
+        "12": 287.26,
+        "15": 331.44,
+        "18": 376.91,
+        "24": 473.91,
+        "30": 562.98,
+        "36": 652.92
+      },
+      "nivd": "01/12/2026"
     },
     {
       "k": "edf",
@@ -1035,16 +1049,18 @@
       "k": "gdb",
       "name": "Gaz de Bordeaux",
       "offer": "NovaFlex Gaz",
-      "a": 0.1598,
-      "b0": 0.201,
-      "niv": "confirmer",
-      "nivd": "01/11/2026",
-      "d": "6 nov. 2026",
+      "a": 0.1704,
+      "b0": 0.2123,
+      "niv": "officiel",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
       "typ": "indexe",
       "s": [
-        "Fiche descriptive officielle Gaz de Bordeaux, NovaFlex Gaz (grille annexe de novembre 2026, valeur de Paris 1er : le prix varie selon la commune, voir docs/GDB-GAZ-NOV2026.md)",
+        "Fiche descriptive Gaz de Bordeaux NovaFlex Gaz, « prix de marché valorisé décembre 2026 », relevée pour Onnaing (B1 0,1704 €/kWh TTC, B0 0,2123, abonnements 30,06 et 12,70 € par mois) et Paris (B1 0,1711) : le site affiche le prix d'Onnaing. Prix indexé sur le prix repère de la CRE, il change chaque mois.",
         "https://www.gazdebordeaux.fr/nos-offres-d-energie/gaz-naturel#telechargement-grille-tarifaire-gaz"
-      ]
+      ],
+      "ab1": 360.72,
+      "ab0": 152.4
     },
     {
       "k": "alterna",
@@ -1543,6 +1559,41 @@
         "Grille officielle EDF Avantage Gaz 2 ans (PDF « Grille de prix », applicable à compter du 1er octobre 2026, reçue le 4 déc. 2026) : Conso 1 (moins de 4 000 kWh/an) 10,00 € par mois ; Conso 2 et 3 (chauffage) 28,45 € par mois. Prix fixe 2 ans.",
         "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille_prix_Avantage_Gaz_2_ans.pdf"
       ]
+    },
+    {
+      "k": "engie",
+      "name": "ENGIE",
+      "offer": "Gaz Adapt 1 an",
+      "a": 0.1699,
+      "b0": 0.20699,
+      "ab1": 387.85,
+      "ab0": 152.46,
+      "zones": {
+        "b1": [
+          0.1699,
+          0.17068,
+          0.17147,
+          0.17225,
+          0.17304,
+          0.17382
+        ],
+        "b0": [
+          0.20699,
+          0.20699,
+          0.20699,
+          0.20699,
+          0.20699,
+          0.20699
+        ]
+      },
+      "niv": "officiel",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
+      "typ": "indexe",
+      "s": [
+        "Grille officielle ENGIE « Adapt 1 an », grille tarifaire de décembre 2026 (fiche descriptive Duo Adapt 1 an, reçue le 4 déc. 2026). Gaz : de 0 à 3 999 kWh 0,20699 €/kWh TTC et 152,46 € par an ; de 4 000 à 29 000 kWh abonnement 387,85 € par an et kWh de 0,16990 (niveau 1) à 0,17382 (niveau 6). Prix indexé sur le prix repère de la CRE, il change chaque mois.",
+        "https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche_descriptive_duo_adapt_1_an.pdf"
+      ]
     }
   ],
   "duo": [],
@@ -1744,8 +1795,8 @@
       "k": "gdb",
       "name": "Gaz de Bordeaux",
       "offer": "NovaFixe Élec",
-      "hp": 0.20536,
-      "hc": 0.1528,
+      "hp": 0.2089,
+      "hc": 0.15524,
       "abo": {
         "6": 190.44,
         "9": 238.56,
@@ -1758,11 +1809,11 @@
       },
       "abo_seul": true,
       "niv": "officiel",
-      "nivd": "01/11/2026",
-      "d": "5 nov. 2026",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
       "typ": "fixe",
       "s": [
-        "Fiche descriptive officielle Gaz de Bordeaux, NovaFixe Élec (grille annexe, souscriptions de novembre 2026, identique à Onnaing, Lille, Paris 1er, Marseille 01 et Moissac)",
+        "Fiches descriptives Gaz de Bordeaux du 1er décembre 2026 (souscription du 01/12 au 31/12/2026), relevées pour Onnaing (59264) et Paris (75001) : prix identiques dans les deux communes pour l'électricité. NovaFixe Élec : prix fixe 3 ans.",
         "https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite#telechargement-grille-tarifaire-elec"
       ]
     },
@@ -2033,8 +2084,8 @@
       "k": "gdb",
       "name": "Gaz de Bordeaux",
       "offer": "Novaflex Élec",
-      "hp": 0.21067,
-      "hc": 0.15646,
+      "hp": 0.21245,
+      "hc": 0.15768,
       "abo": {
         "6": 190.44,
         "9": 238.56,
@@ -2047,13 +2098,13 @@
       },
       "abo_seul": true,
       "niv": "officiel",
-      "nivd": "01/11/2026",
-      "d": "5 nov. 2026",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
       "typ": "indexe",
       "vert": true,
       "s": [
-        "Fiche descriptive officielle Gaz de Bordeaux, Novaflex Élec (grille annexe, identique à Onnaing, Lille, Paris 1er, Marseille 01 et Moissac pour la Base ; Onnaing seul relevé pour Novaflex)",
-        "https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite/offre-electricite-verte-prix-indexe"
+        "Fiches descriptives Gaz de Bordeaux du 1er décembre 2026 (souscription du 01/12 au 31/12/2026), relevées pour Onnaing (59264) et Paris (75001) : prix identiques dans les deux communes pour l'électricité. Novaflex Élec : indexé sur le tarif réglementé, moins 2 % sur le kWh HT.",
+        "https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite#telechargement-grille-tarifaire-elec"
       ]
     },
     {
@@ -2422,6 +2473,32 @@
       "s": [
         "Grille officielle happ-e, offre Électricité 1 an, annexe prix en vigueur au 01/11/2026 (reçue le 25 nov. 2026) : fourniture 0,20942 €/kWh TTC en Base (heures pleines 0,21751, creuses 0,18829) et abonnement de fourniture 44,35 € par an ; l'acheminement n'est pas dans la grille : ajouté 0,050816 €/kWh (même acheminement qu'ENGIE, courte utilisation) et abonnement d'acheminement courte utilisation 4 plages (6 kVA : 141,19 € par an), soit 0,2602 €/kWh et 185,54 € par an à 6 kVA, prix retrouvé dans le comparateur du médiateur le 24 nov. 2026 (0,2602 €/kWh ; abonnement 185,03 € à 6 kVA et 228,00 € à 9 kVA, soit 0,5 € de moins). Heures pleines / creuses : prix du comparateur du médiateur (0,2766 / 0,2214 €/kWh à 6 kVA, acheminement différencié), car la grille ne donne pas le total.",
         "https://www.happ-e.fr/"
+      ]
+    },
+    {
+      "k": "engie",
+      "name": "ENGIE",
+      "offer": "Elec Adapt 1 an",
+      "hp": 0.22505,
+      "hc": 0.16636,
+      "abo": {
+        "6": 194.11,
+        "9": 244.24,
+        "12": 292.64,
+        "15": 338.16,
+        "18": 384.98,
+        "24": 484.67,
+        "30": 576.43,
+        "36": 669.06
+      },
+      "abo_seul": true,
+      "niv": "officiel",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
+      "typ": "indexe",
+      "s": [
+        "Grille officielle ENGIE « Adapt 1 an », grille tarifaire de décembre 2026 (fiche descriptive Duo Adapt 1 an, reçue le 4 déc. 2026). Indexé sur le tarif réglementé.",
+        "https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche_descriptive_duo_adapt_1_an.pdf"
       ]
     }
   ]
