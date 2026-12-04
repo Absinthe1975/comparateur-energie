@@ -89,7 +89,7 @@
    "name": "Gaz de Bordeaux",
    "offer": "NovaFixe BioGaz",
    "a": 0.1346,
-   "d": "3 déc. 2026",
+   "d": "4 déc. 2026",
    "niv": "confirmer",
    "s": [
     "prix-elec.com",
@@ -150,7 +150,7 @@
    "name": "ENGIE",
    "offer": "Gaz Référence 3 ans",
    "a": 0.1414,
-   "d": "3 déc. 2026",
+   "d": "4 déc. 2026",
    "niv": "confirmer",
    "s": [
     "prix-elec.com",
@@ -452,7 +452,7 @@
    "name": "ilek",
    "offer": "ÉnRFixe+ Gaz",
    "a": 0.1652,
-   "d": "2 déc. 2026",
+   "d": "4 déc. 2026",
    "niv": "confirmer",
    "typ": "fixe",
    "vert": true,

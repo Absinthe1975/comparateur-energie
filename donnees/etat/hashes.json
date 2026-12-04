@@ -8,13 +8,13 @@
  "https://prix-elec.com/fournisseurs/primeo/offres|Essentielle Verte": "b908eca7c45ec207",
  "https://prix-elec.com/fournisseurs/alterna/offres|Mon électricité française fixe 1 an": "b43b18bad5ac6c51",
  "https://prix-elec.com/fournisseurs/edf/offres|Zen Online": "4ac3b0a2f68e1f6e",
- "https://prix-elec.com/fournisseurs/octopus-energy/offres|Intelligent Octopus": "57eb1b053ccdaaa6",
+ "https://prix-elec.com/fournisseurs/octopus-energy/offres|Intelligent Octopus": "74c54061dda636d9",
  "https://prix-elec.com/fournisseurs/engie/offres|Elec Référence 3 ans": "aeec2109cc72efda",
  "https://prix-elec.com/fournisseurs/ilek/offres|ÉnRFixe+ Elec": "007b0658e1790f6e",
  "https://prix-elec.com/fournisseurs/enercoop/offres|Offre Base": "0523077ca17e2909",
  "https://prix-elec.com/fournisseurs/ekwateur/offres|Gaz Naturel 15 % Biogaz Fixe": "635708e93fe3d343",
  "https://prix-elec.com/fournisseurs/edf/offres|Avantage Gaz 2 ans": "590881d001ce551a",
- "https://prix-elec.com/fournisseurs/gaz-de-bordeaux/offres|NovaFixe BioGaz": "6c3a8cf4ac49f1a3",
+ "https://prix-elec.com/fournisseurs/gaz-de-bordeaux/offres|NovaFixe BioGaz": "90017716f1dad990",
  "https://prix-elec.com/fournisseurs/ohm-energie/offres|Extra Eco Gaz": "bd87e685b47c0299",
  "https://prix-elec.com/fournisseurs/dyneff/offres|Contrat+ Gaz 15 % Vert": "38182e38e8f48a95",
  "https://prix-elec.com/fournisseurs/mint-energie/offres|Biogaz Online": "5917591679786b54",
@@ -23,13 +23,13 @@
  "https://prix-elec.com/fournisseurs/edf/parrainage|EDF": "1e04cb67b5c343e0",
  "https://www.totalenergies.fr/particuliers/pourquoi-nous-choisir/5-bonnes-raisons-de-nous-choisir/parrainer-ses-proches|TotalEnergies": "f708ca8ba51d5a24",
  "https://prix-elec.com/fournisseurs/gaz-de-bordeaux/parrainage|Gaz de Bordeaux": "a22fc0639486e7b6",
- "https://prix-elec.com/fournisseurs/octopus-energy/parrainage|Octopus Energy": "82d7e9f5f22ed4d2",
+ "https://prix-elec.com/fournisseurs/octopus-energy/parrainage|Octopus Energy": "ac4fd7bdeb0a079a",
  "https://prix-elec.com/fournisseurs/plenitude/parrainage|Plenitude": "e3a3a296201f6d5e",
  "https://prix-elec.com/fournisseurs/mint-energie/parrainage|Mint Énergie": "f20e41522d478fd6",
- "https://prix-elec.com/fournisseurs/alpiq/parrainage|Alpiq": "eb264639e3b0116c",
+ "https://prix-elec.com/fournisseurs/alpiq/parrainage|Alpiq": "8d3d6931cb8dc0ba",
  "https://particuliers.primeo-energie.fr/wp-content/uploads/Reglement-du-programme-de-parrainage-Primeo-Energie-2026.pdf|Primeo Energie": "477a73ecc62c70e9",
  "https://www.hellowatt.fr/contrat-electricite/prix-electricite|tarif réglementé": "c4f3e86db0cab1a0",
- "https://www.hellowatt.fr/contrat-gaz-naturel/prix-repere|prix repère": "f19211b417179edd",
+ "https://www.hellowatt.fr/contrat-gaz-naturel/prix-repere|prix repère": "e11be1891138d3cc",
  "https://jeswitch.fr/energie/actualites/prix-repere-gaz-naturel-cre|prix repère": "995f7e4be237e45b",
  "https://www.energie-info.fr/octobre-2026-publication-du-prix-repere-du-gaz-par-la-cre/|prix repère": "a23855f678729859",
  "grilles": {
@@ -111,6 +111,6 @@
   }
  },
  "https://www.gazdebordeaux.fr/nos-conseils-energie/mon-contrat-d-energie/parrainage-gaz-de-bordeaux|Gaz de Bordeaux": "6d34af3478fabc75",
- "https://prix-elec.com/fournisseurs/engie/offres|Gaz Référence 3 ans": "4363b17a9793ff7b",
- "https://prix-elec.com/fournisseurs/ilek/offres|ÉnRFixe+ Gaz": "e13a0c426a780e27"
+ "https://prix-elec.com/fournisseurs/engie/offres|Gaz Référence 3 ans": "5588c4b32aaa829d",
+ "https://prix-elec.com/fournisseurs/ilek/offres|ÉnRFixe+ Gaz": "972912c31ef67e5b"
 }
