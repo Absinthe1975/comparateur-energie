@@ -1,7 +1,7 @@
 <!-- Mémo retiré du site le 2 novembre 2026, conservé ici. Ne l'oublie pas : à relire avant chaque session. -->
 # Mémo : ce qu'il reste à faire
 
-Mémo du 14 novembre 2026. Il commence par une vue d'ensemble (à lire en premier), puis donne le détail fournisseur par fournisseur. Un sujet est abandonné définitivement : la lecture des factures (vie privée : le site ne demande, ne lit et ne conserve aucune facture ni donnée personnelle).
+Mémo mis à jour le 4 décembre 2026. Mise à jour automatique des prix : le passage du 3 déc. à 10 h 14 a réussi ; celui de 17 h 51 a été coupé après 45 min (service d'IA trop lent), sans dégât. À revérifier après le passage du 4 déc. vers 8 h 23 ; correctif possible : limiter l'étape IA à 30 min. Sinon, mémo du 14 novembre 2026. Il commence par une vue d'ensemble (à lire en premier), puis donne le détail fournisseur par fournisseur. Un sujet est abandonné définitivement : la lecture des factures (vie privée : le site ne demande, ne lit et ne conserve aucune facture ni donnée personnelle).
 
 ## Vue d'ensemble
 
