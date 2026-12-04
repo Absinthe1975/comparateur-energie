@@ -6,7 +6,7 @@ Mémo mis à jour le 4 décembre 2026. Mise à jour automatique des prix : le pa
 ## Vue d'ensemble
 
 ### 1. Ce que je peux faire seul, sans rien de ta part
-- Fins de promotions : le site masque tout seul une promotion après sa date de fin ([EDF « 80 ans »](https://particulier.edf.fr/fr/accueil/autres-pages/80ans-80euros.html) 15 nov., [Gaz de Bordeaux](https://ressources.gazdebordeaux.fr/DOCUMENTS/REGLEMENT/Reglement_novafixe_bonus_elec.pdf) 30 nov.). Il n'y a rien d'urgent à faire ; je supprime les lignes périmées de `data.json` dans un nettoyage de temps en temps ([ENGIE](https://particuliers.engie.fr/) retirée le 10 nov.). Les branches mortes du dépôt sont supprimées chaque dimanche par le flux « Nettoyage des anciennes branches ». 31 déc. : [Énergie d'ici](https://www.energiedici.fr/) (offre du bulletin valable jusqu'au 31 déc. 2026, à ressaisir avec la nouvelle grille) ; retirer la prime [OHM](https://www.ohm-energie.com/) / [EDF](https://particulier.edf.fr/) et la fin du parrainage EDF.
+- **31 déc. 2026** : [Énergie d'ici](https://www.energiedici.fr/) (offre du bulletin valable jusqu'au 31 déc., à ressaisir avec la nouvelle grille) ; retirer la prime [OHM](https://www.ohm-energie.com/) / [EDF](https://particulier.edf.fr/) et la fin du parrainage EDF.
 
 ### 2. Ce qu'il me faut de toi (documents à m'envoyer)
 Par ordre d'utilité. Un fichier enregistré (PDF ou .mhtml, Ctrl+S) suffit à chaque fois.
