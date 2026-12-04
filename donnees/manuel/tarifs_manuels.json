@@ -969,32 +969,55 @@
       "k": "dyneff",
       "offer": "Contrat+ Gaz 15 % Vert",
       "s": [
-        "Grille officielle Dyneff gaz (PDF « Prix fixe oct-26 », émise le 1er octobre 2026)",
-        "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/09/Contrat-gaz-15-vert-Prix-fixe-oct-26.pdf"
-      ]
+        "Grille officielle Dyneff gaz 15 % renouvelable (PDF « Prix fixe déc-26 », émise le 1er décembre 2026, reçue le 4 déc. 2026) : B1 0,14374 €/kWh TTC et 39,11 € par mois ; B0 0,18547 €/kWh et 13,62 € par mois. Grille mensuelle : valable jusqu'à la fin du mois.",
+        "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/12/Contrat-gaz-15-vert-Prix-fixe-dec-26.pdf"
+      ],
+      "name": "Dyneff",
+      "a": 0.14374,
+      "b0": 0.18547,
+      "ab1": 469.32,
+      "ab0": 163.44,
+      "niv": "officiel",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
+      "typ": "fixe",
+      "vert": true
     },
     {
       "k": "dyneff",
       "offer": "Contrat+ Gaz 55 % Vert",
       "s": [
-        "Grille officielle Dyneff gaz (PDF « Prix fixe oct-26 », émise le 1er octobre 2026)",
-        "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/09/Contrat-gaz-55-vert-Prix-fixe-oct-26.pdf"
-      ]
+        "Grille officielle Dyneff gaz 55 % renouvelable (PDF « Prix fixe déc-26 », émise le 1er décembre 2026, reçue le 4 déc. 2026) : B1 0,15622 €/kWh TTC et 39,11 € par mois ; B0 0,19795 €/kWh et 13,62 € par mois. Grille mensuelle : valable jusqu'à la fin du mois.",
+        "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/12/Contrat-gaz-55-vert-Prix-fixe-dec-26.pdf"
+      ],
+      "name": "Dyneff",
+      "a": 0.15622,
+      "b0": 0.19795,
+      "ab1": 469.32,
+      "ab0": 163.44,
+      "niv": "officiel",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
+      "typ": "fixe",
+      "vert": true
     },
     {
       "k": "dyneff",
       "offer": "Contrat+ Gaz 100 % Vert",
       "s": [
-        "Grille officielle Dyneff gaz 100 % renouvelable (PDF « Prix fixe nov-26 », émise le 1er novembre 2026, reçue le 30 nov. 2026) : B1 0,18913 €/kWh TTC et 39,11 € par mois ; B0 0,23087 €/kWh et 13,62 € par mois ; prix du comparateur du médiateur (0,1891 €/kWh) retrouvé",
-        "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/11/Contrat-gaz-100-vert-Prix-fixe-nov-26.pdf"
+        "Grille officielle Dyneff gaz 100 % renouvelable (PDF « Prix fixe déc-26 », émise le 1er décembre 2026, reçue le 4 déc. 2026) : B1 0,17026 €/kWh TTC et 39,11 € par mois ; B0 0,21199 €/kWh et 13,62 € par mois. Grille mensuelle : valable jusqu'à la fin du mois.",
+        "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/12/Contrat-gaz-100-vert-Prix-fixe-dec-26.pdf"
       ],
-      "a": 0.18913,
-      "b0": 0.23087,
+      "a": 0.17026,
+      "b0": 0.21199,
       "niv": "officiel",
-      "nivd": "01/11/2026",
-      "d": "30 nov. 2026",
+      "nivd": "01/12/2026",
+      "d": "4 déc. 2026",
       "vert": true,
-      "name": "Dyneff"
+      "name": "Dyneff",
+      "ab1": 469.32,
+      "ab0": 163.44,
+      "typ": "fixe"
     },
     {
       "k": "octo",
