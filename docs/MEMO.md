@@ -19,7 +19,7 @@ Par ordre d'utilité. Un fichier enregistré (PDF ou .mhtml, Ctrl+S) suffit à c
 - **[Octopus](https://octopusenergy.fr/)** : confirmer que l'offre saisonnière ([OctoSaisons](https://octopusenergy.fr/octosaisons)) suppose bien 55 % de la consommation en hiver et 7 % de jours rouges. Les plages d'heures creuses sont confirmées le 16 nov. par la page officielle d'Octopus ; ces deux parts (55 % et 7 %) sont des hypothèses du site, Octopus ne les publie pas.
 
 **Offres à prix fixe manquantes** (la grille du fournisseur, pas celle de Selectra, une offre à la fois)
-- [EDF Zen Fixe 3 ans](https://particulier.edf.fr/content/dam/2-Actifs/Documents/Prix/grille-prix-zen-fixe50.pdf) (offre en test, par téléphone ; Zen Fixe 2 ans est déjà au site), [Octopus Eco Fixe 2 ans](https://octopusenergy.fr/offre-electricite-tarifs), [Plenitude Plenifix 1 an](https://eniplenitude.fr/), [Gaz de Bordeaux NovaFixe Bonus](https://ressources.gazdebordeaux.fr/DOCUMENTS/REGLEMENT/Reglement_novafixe_bonus_elec.pdf).
+- [Octopus Eco Fixe 2 ans](https://octopusenergy.fr/offre-electricite-tarifs) (grille de novembre ou décembre ; celle d'octobre trouvée est « Eco Fixe Plus »), [Plenitude Plenifix 1 an](https://eniplenitude.fr/) (le PDF trouvé sur leur site date de janv. 2025 : il faut la grille actuelle), [Gaz de Bordeaux NovaFixe Bonus](https://ressources.gazdebordeaux.fr/DOCUMENTS/REGLEMENT/Reglement_novafixe_bonus_elec.pdf).
 
 **Fiches descriptives pour les filtres**
 - Pour plusieurs offres, le type de prix, la durée de blocage et l'énergie verte manquent : elles disparaissent dès qu'on active le filtre correspondant (voir « Limites connues »).

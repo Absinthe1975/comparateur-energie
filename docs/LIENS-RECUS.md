@@ -104,7 +104,7 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 - page de prix (comparateur) : https://prix-elec.com/fournisseurs/edf/offres
 - page de prix (second comparateur) : https://www.fournisseurs-electricite.com/fournisseurs/edf/tarifs
 - source : Grille officielle EDF Zen Fixe (PDF « Grille de prix », applicable au 1er octobre 2026) (Zen Fixe (prix fixe 2 ans)) : https://particulier.edf.fr/fr/accueil/electricite-gaz/zen-fixe.html
-- source : Comparateur du médiateur national de l'énergie (6 et 9 kVA, 6 000 kWh, Onnaing, 24-25 nov. 2026) : prix du kWh TTC lus tels quels, pas de grille officielle du fournisseur reçue (Zen Fixe 3 ans) : https://comparateur-offres.energie-info.fr/
+- source : Grille officielle EDF Zen Fixe, prix fixe du kWh HT pendant 3 ans (PDF « Grille de prix », réf. ZF50, applicable au 21 octobre 2026, reçue le 4 déc. 2026) : offre en test, nombre de souscriptions limité, par téléphone ; abonnements identiques à Zen Fixe 2 ans. (Zen Fixe 3 ans) : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Prix/grille-prix-zen-fixe50.pdf
 - parrainage : Page officielle EDF + modalités du programme (PDF) : https://particulier.edf.fr/fr/accueil/electricite-gaz/choisir-edf/parrainage.html
 
 ### Ekwateur
@@ -533,3 +533,4 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 - ENGIE, grille de décembre 2026 (fiche Duo Adapt 1 an) : Elec Adapt 1 an Base 0,21002 / 0,20837 €, heures pleines / creuses 0,22505 / 0,16636 € ; Gaz Adapt 1 an B1 de 0,16990 à 0,17382 : https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche_descriptive_duo_adapt_1_an.pdf
 - Gaz de Bordeaux NovaFixe Gaz (3 ans, 20 % biogaz), fiche du 1er déc. 2026 : B1 0,1398 (Paris 0,1409), B0 0,1816 : https://www.gazdebordeaux.fr/nos-offres-d-energie/gaz-naturel
 - Dyneff gaz, grilles de décembre 2026 (reçues le 4 déc.) : B1 0,14374 (15 % vert), 0,15622 (55 %), 0,17026 (100 %) €/kWh TTC ; B0 0,18547, 0,19795, 0,21199 ; abonnements 39,11 et 13,62 € par mois : https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/12/Contrat-gaz-100-vert-Prix-fixe-dec-26.pdf
+- EDF Zen Fixe 3 ans (grille ZF50 du 21 oct. 2026, reçue le 4 déc.) : Base 0,2107 / 0,2092 €, heures pleines / creuses 0,2259 / 0,1669 € : https://particulier.edf.fr/content/dam/2-Actifs/Documents/Prix/grille-prix-zen-fixe50.pdf
