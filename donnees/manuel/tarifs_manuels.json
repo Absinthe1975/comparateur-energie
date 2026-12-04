@@ -778,13 +778,27 @@
       "offer": "Zen Fixe 3 ans",
       "a": 0.2107,
       "b": 0.2092,
-      "d": "25 nov. 2026",
-      "niv": "confirmer",
+      "d": "4 déc. 2026",
+      "niv": "officiel",
       "typ": "fixe",
       "s": [
-        "Comparateur du médiateur national de l'énergie (6 et 9 kVA, 6 000 kWh, Onnaing, 24-25 nov. 2026) : prix du kWh TTC lus tels quels, pas de grille officielle du fournisseur reçue",
-        "https://comparateur-offres.energie-info.fr/"
-      ]
+        "Grille officielle EDF Zen Fixe, prix fixe du kWh HT pendant 3 ans (PDF « Grille de prix », réf. ZF50, applicable au 21 octobre 2026, reçue le 4 déc. 2026) : offre en test, nombre de souscriptions limité, par téléphone ; abonnements identiques à Zen Fixe 2 ans.",
+        "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Prix/grille-prix-zen-fixe50.pdf"
+      ],
+      "ab6": 190.32,
+      "ab9": 238.56,
+      "abo": {
+        "3": 145.56,
+        "6": 190.32,
+        "9": 238.56,
+        "12": 285.12,
+        "15": 328.8,
+        "18": 373.68,
+        "24": 469.68,
+        "30": 557.64,
+        "36": 646.56
+      },
+      "nivd": "21/10/2026"
     },
     {
       "k": "octo",
@@ -2524,6 +2538,31 @@
       "s": [
         "Grille officielle ENGIE « Adapt 1 an », grille tarifaire de décembre 2026 (fiche descriptive Duo Adapt 1 an, reçue le 4 déc. 2026). Indexé sur le tarif réglementé.",
         "https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche_descriptive_duo_adapt_1_an.pdf"
+      ]
+    },
+    {
+      "k": "edf",
+      "name": "EDF",
+      "offer": "Zen Fixe 3 ans",
+      "hp": 0.2259,
+      "hc": 0.1669,
+      "abo": {
+        "6": 190.32,
+        "9": 238.56,
+        "12": 285.12,
+        "15": 328.8,
+        "18": 373.68,
+        "24": 469.68,
+        "30": 557.64,
+        "36": 646.56
+      },
+      "niv": "officiel",
+      "nivd": "21/10/2026",
+      "d": "4 déc. 2026",
+      "typ": "fixe",
+      "s": [
+        "Grille officielle EDF Zen Fixe, prix fixe du kWh HT pendant 3 ans (PDF « Grille de prix », réf. ZF50, applicable au 21 octobre 2026, reçue le 4 déc. 2026) : offre en test, nombre de souscriptions limité, par téléphone ; abonnements identiques à Zen Fixe 2 ans.",
+        "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Prix/grille-prix-zen-fixe50.pdf"
       ]
     }
   ]
