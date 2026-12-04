@@ -575,8 +575,8 @@
       "k": "total",
       "name": "TotalEnergies",
       "offer": "Fixe 3 ans Électricité",
-      "a": 0.227,
-      "b": 0.2252,
+      "a": 0.2327,
+      "b": 0.2309,
       "ab6": 190.32,
       "ab9": 238.56,
       "abo": {
@@ -591,12 +591,12 @@
         "36": 646.56
       },
       "niv": "officiel",
-      "nivd": "26/10/2026",
-      "d": "18 nov. 2026",
+      "nivd": "23/11/2026",
+      "d": "4 déc. 2026",
       "typ": "fixe",
       "eng": 36,
       "s": [
-        "Grille officielle TotalEnergies « Offre Fixe 3 ans » (électricité, 26 octobre 2026) et fiche descriptive Fixe 3 ans Électricité & Gaz reçues le 18 nov. 2026",
+        "Grille officielle TotalEnergies Offre Fixe 3 ans (PDF du 23 nov. 2026, reçu le 4 déc. 2026) : prix HT et abonnement HT fixes 3 ans ; TTC indicatif.",
         "https://www.totalenergies.fr/particuliers/electricite-et-gaz/offres-d-electricite-et-gaz/offre-fixe-3-ans-electricite-et-gaz"
       ]
     },
@@ -1340,37 +1340,38 @@
       "k": "total",
       "name": "TotalEnergies",
       "offer": "Spéciale Gaz (-10 % sur le kWh)",
-      "a": 0.1412,
-      "b0": 0.1719,
+      "a": 0.1515,
+      "b0": 0.1821,
       "ab1": 360.84,
       "ab0": 152.4,
       "zsys": "total",
       "zdef": 1,
       "zg": {
         "b1": [
-          0.1397,
-          0.1412,
-          0.1435,
-          0.1469,
-          0.1509,
-          0.1562
+          0.15,
+          0.1515,
+          0.1537,
+          0.1572,
+          0.161,
+          0.1664
         ],
         "b0": [
-          0.1711,
-          0.1719,
-          0.1734,
-          0.175,
-          0.1771,
-          0.1801
+          0.1813,
+          0.1821,
+          0.1835,
+          0.1851,
+          0.1873,
+          0.1903
         ]
       },
       "niv": "confirmer",
-      "d": "18 nov. 2026",
+      "d": "4 déc. 2026",
       "typ": "indexe",
       "s": [
-        "Grille officielle TotalEnergies « Offre Spéciale » (gaz, 6 zones, prix indexé sur le prix repère de la CRE, 1er novembre 2026) moins la remise de 10 % sur le kWh HT pendant 3 ans (prix calculé par le site : taxes de la grille conservées, TVA 20 %) ; page et fiche reçues le 18 nov. 2026",
+        "Grille officielle TotalEnergies Offre Spéciale (PDF du 1er déc. 2026, reçu le 4 déc. 2026), gaz indexé sur le prix repère de la CRE, moins la remise de 10 % sur le kWh HT (prix calculé par le site : taxes de la grille conservées, TVA 20 %). Le comparateur du médiateur affiche le prix de la grille sans la remise.",
         "https://www.totalenergies.fr/particuliers/electricite-et-gaz/offres-d-electricite-et-gaz/offre-speciale-electricite-et-gaz"
-      ]
+      ],
+      "nivd": "01/12/2026"
     },
     {
       "k": "plen",
@@ -2158,8 +2159,8 @@
       "k": "total",
       "name": "TotalEnergies",
       "offer": "Fixe 3 ans Électricité",
-      "hp": 0.2435,
-      "hc": 0.1791,
+      "hp": 0.2497,
+      "hc": 0.1833,
       "abo": {
         "6": 192.6,
         "9": 241.92,
@@ -2172,12 +2173,12 @@
       },
       "abo_seul": true,
       "niv": "officiel",
-      "nivd": "26/10/2026",
-      "d": "18 nov. 2026",
+      "nivd": "23/11/2026",
+      "d": "4 déc. 2026",
       "typ": "fixe",
       "eng": 36,
       "s": [
-        "Grille officielle TotalEnergies « Offre Fixe 3 ans » (électricité, 26 octobre 2026) et fiche descriptive Fixe 3 ans Électricité & Gaz reçues le 18 nov. 2026",
+        "Grille officielle TotalEnergies Offre Fixe 3 ans (PDF du 23 nov. 2026, reçu le 4 déc. 2026) : prix HT et abonnement HT fixes 3 ans ; TTC indicatif.",
         "https://www.totalenergies.fr/particuliers/electricite-et-gaz/offres-d-electricite-et-gaz/offre-fixe-3-ans-electricite-et-gaz"
       ]
     },
