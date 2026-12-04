@@ -134,7 +134,7 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 - page de prix (comparateur) : https://prix-elec.com/fournisseurs/gaz-de-bordeaux/offres
 - page de prix (second comparateur) : https://www.fournisseurs-electricite.com/fournisseurs/gaz-de-bordeaux/tarifs
 - source : Fiches descriptives Gaz de Bordeaux du 1er décembre 2026 (souscription du 01/12 au 31/12/2026), relevées pour Onnaing (59264) et Paris (75001) : prix identiques dans les deux communes pour l'électricité. NovaFixe Élec : prix fixe 3 ans. (NovaFixe Élec) : https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite#telechargement-grille-tarifaire-elec
-- source : Fiche descriptive officielle Gaz de Bordeaux, NovaFixe Gaz (grille annexe de novembre 2026, valeur de Paris 1er : le prix varie selon la commune, voir docs/GDB-GAZ-NOV2026.md) (NovaFixe BioGaz) : https://www.gazdebordeaux.fr/nos-offres-d-energie/gaz-naturel#telechargement-grille-tarifaire-gaz
+- source : Fiche descriptive Gaz de Bordeaux NovaFixe Gaz (prix fixe 3 ans, 20 % de biogaz), « prix de marché valorisé décembre 2026 », relevée pour Onnaing (B1 0,1398 €/kWh TTC, B0 0,1816, abonnements 30,06 et 12,70 € par mois) et Paris (B1 0,1409, B0 0,1827) : le site affiche le prix d'Onnaing. (NovaFixe BioGaz) : https://www.gazdebordeaux.fr/nos-offres-d-energie/gaz-naturel#telechargement-grille-tarifaire-gaz
 - parrainage : gazdebordeaux.fr : https://www.gazdebordeaux.fr/nos-conseils-energie/mon-contrat-d-energie/parrainage-gaz-de-bordeaux
 
 ### GEG
@@ -531,3 +531,4 @@ Ce fichier garde tous les liens qui servent au site, pour ne jamais les perdre. 
 ## 4 décembre 2026 : Gaz de Bordeaux et ENGIE (grilles de décembre appliquées)
 - Gaz de Bordeaux, fiches du 1er déc. 2026 (Onnaing 59264 et Paris 75001) : NovaFixe Élec 0,19517 / 0,19366 € ; Novaflex Élec 0,19843 / 0,19688 € ; NovaFlex Gaz B1 0,1704 (Paris 0,1711), B0 0,2123 : https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite
 - ENGIE, grille de décembre 2026 (fiche Duo Adapt 1 an) : Elec Adapt 1 an Base 0,21002 / 0,20837 €, heures pleines / creuses 0,22505 / 0,16636 € ; Gaz Adapt 1 an B1 de 0,16990 à 0,17382 : https://particuliers.engie.fr/content/dam/pdf/fiches-descriptives/fiche_descriptive_duo_adapt_1_an.pdf
+- Gaz de Bordeaux NovaFixe Gaz (3 ans, 20 % biogaz), fiche du 1er déc. 2026 : B1 0,1398 (Paris 0,1409), B0 0,1816 : https://www.gazdebordeaux.fr/nos-offres-d-energie/gaz-naturel
