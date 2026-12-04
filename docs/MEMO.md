@@ -12,7 +12,6 @@ Mémo mis à jour le 4 décembre 2026. Mise à jour automatique des prix : le pa
 Par ordre d'utilité. Un fichier enregistré (PDF ou .mhtml, Ctrl+S) suffit à chaque fois.
 
 **À envoyer en priorité** (clique sur le lien, enregistre la grille en PDF ou la page en .mhtml avec Ctrl+S, envoie-la-moi)
-- [Dyneff](https://www.dyneff-elec-gaz.fr/offres/contrat-gaz-vert/) : grilles gaz 55 % et 15 % vert de novembre ou décembre (celles d'octobre sont déjà au site ; essaie de remplacer « 100-vert » par « 55-vert » ou « 15-vert » dans [le PDF de novembre](https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/11/Contrat-gaz-100-vert-Prix-fixe-nov-26.pdf)).
 - [Comparateur du médiateur](https://comparateur-offres.energie-info.fr/) : seulement si tu veux recouper autre chose (pas de script possible, robots.txt : « Disallow: / »). Restent à placer : Mon Contrat Elec Vert Fixe (0,2899, fournisseur inconnu), GEG et TotalEnergies Fixe 3 ans (prix du médiateur plus élevés).
 - **Ekwateur, Mint, Alterna** : souscriptions fermées le 20 nov. 2026 ([Ekwateur](https://ekwateur.fr/), [Mint, page de fermeture](https://souscription.mint-energie.com/Pages/Souscription/fermeture.aspx), [Alterna](https://souscrire.alterna-energie.fr/)). Le site les garde hors classement. Rien à envoyer : à revérifier de temps en temps pour les rouvrir.
 
