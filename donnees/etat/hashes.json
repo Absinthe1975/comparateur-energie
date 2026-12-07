@@ -8,13 +8,13 @@
  "https://prix-elec.com/fournisseurs/primeo/offres|Essentielle Verte": "b908eca7c45ec207",
  "https://prix-elec.com/fournisseurs/alterna/offres|Mon électricité française fixe 1 an": "b43b18bad5ac6c51",
  "https://prix-elec.com/fournisseurs/edf/offres|Zen Online": "4ac3b0a2f68e1f6e",
- "https://prix-elec.com/fournisseurs/octopus-energy/offres|Intelligent Octopus": "8638e25ef288ae9c",
+ "https://prix-elec.com/fournisseurs/octopus-energy/offres|Intelligent Octopus": "010beed89e3ad0ee",
  "https://prix-elec.com/fournisseurs/engie/offres|Elec Référence 3 ans": "aeec2109cc72efda",
  "https://prix-elec.com/fournisseurs/ilek/offres|ÉnRFixe+ Elec": "007b0658e1790f6e",
  "https://prix-elec.com/fournisseurs/enercoop/offres|Offre Base": "0523077ca17e2909",
  "https://prix-elec.com/fournisseurs/ekwateur/offres|Gaz Naturel 15 % Biogaz Fixe": "635708e93fe3d343",
  "https://prix-elec.com/fournisseurs/edf/offres|Avantage Gaz 2 ans": "590881d001ce551a",
- "https://prix-elec.com/fournisseurs/gaz-de-bordeaux/offres|NovaFixe BioGaz": "c1728ecc8e09ec6d",
+ "https://prix-elec.com/fournisseurs/gaz-de-bordeaux/offres|NovaFixe BioGaz": "c15492fae360c484",
  "https://prix-elec.com/fournisseurs/ohm-energie/offres|Extra Eco Gaz": "bd87e685b47c0299",
  "https://prix-elec.com/fournisseurs/dyneff/offres|Contrat+ Gaz 15 % Vert": "38182e38e8f48a95",
  "https://prix-elec.com/fournisseurs/mint-energie/offres|Biogaz Online": "5917591679786b54",
@@ -74,16 +74,16 @@
    "url": "https://particuliers.primeo-energie.fr/wp-content/uploads/GT-FD-Offre-Essentielle-Verte.pdf"
   },
   "dyneff · Contrat+ Électricité (Base)": {
-   "sha": "45e32c47b2a4cba0308e7b2c64d1f7a8857e0c6b8bcde549f133195680c02cc6",
-   "url": "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_JAN27_BASE_270101.pdf"
+   "sha": "727cc537f29dd2a0030d5aa47600872e80d68b732e08e8e2396588adcf4989fd",
+   "url": "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_JAN27_BASE_270101-1.pdf"
   },
   "enercoop · Offre Base (annexes tarifaires particuliers)": {
    "sha": "da33ad5fc6d92f5979a17b55802d05f431d7b81a0b6b4386f6b399be31a843a5",
    "url": "https://www.faq.enercoop.fr/hc/fr/article_attachments/37607556170770"
   },
   "dyneff · Contrat+ Électricité (heures pleines / creuses)": {
-   "sha": "9f3b2776c0bd09894e77828946a729f247ee818373e6552474907d79f6ece012",
-   "url": "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_JAN27_HPHC_270101.pdf"
+   "sha": "345e6cedc2731b0fff1454755e33b31602d368ef1df940e7d7aac13b754f1cb5",
+   "url": "https://www.dyneff-elec-gaz.fr/wp-content/uploads/2026/02/ContratElec_JAN27_HPHC_270101-1.pdf"
   },
   "geg · Élec Verte fixe 3 ans (grille)": {
    "sha": "2f0cdd826edab27b6649c7d228ba5be100b804aea924ff51255b11a233d53444",
