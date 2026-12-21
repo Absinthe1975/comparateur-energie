@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-15",
- "updated_label": "15 déc. 2026",
+ "updated": "2026-12-21",
+ "updated_label": "21 déc. 2026",
  "primes": {
   "edf": {
    "name": "EDF",
@@ -339,7 +339,7 @@
   }
  },
  "duo": [],
- "updated_time": "04:36",
+ "updated_time": "17:51",
  "liens": {
   "edf": "https://particulier.edf.fr/",
   "total": "https://www.totalenergies.fr/particuliers",
